@@ -1,8 +1,8 @@
-##Introduccion:
+## Introduccion:
 
 Se analizara el I2C. Se requiere de un programa en Python que permita comunicar una pantalla OLED de 128 x 32 pixeles a través de los módulos pre existentes en los repositorios de Adafruit. una vez conectada la pantalla se procurara fabricar una imagen.
 
-##Metodologia:
+## Metodologia:
 En esta actividad se utilizara la pantalla Oled de 128x64 mencionada anteriormente, la Raspberry y se conectaran a los siguientes puertos:
 * 5V
 * GND
@@ -21,5 +21,5 @@ Como se menciono anteriormente aqui mostraremos las 2 lineas de codigo necesaria
 `draw.line((24, 33, 26, 33), fill=0,width=7)`
 `draw.line((32, 28, 34, 28), fill=0,width=3)`
 
-##Resultados:
+## Resultados:
 
