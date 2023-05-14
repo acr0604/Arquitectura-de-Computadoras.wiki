@@ -1,4 +1,4 @@
-##Introduccion:
+## Introduccion:
 
 En esta actividad se comenzara a ver la forma en la que operan y se configuran los pines de propósito
 general (GPIO) de la Rasperry.
@@ -9,7 +9,7 @@ ello se programará un contador ascendente/descendente de 0 a F con un display d
 Por lo tanto, se deberan definir al menos 7 pines de propósito general como salidas y conectar cada una
 de a un display de siete segmentos. 
 
-##Metodologia:
+## Metodologia:
 
 Se utilizara el display a 7 segmentos, la Raspberry pi4, junto con 7 jumpers para la transferencia correcta de señales desde la raspberry al display de 7 segmentos. una vez conectados todos los pines incluidos los 3.3V y la GND procedemos a cargarle el codigo, el cual esta desarrollado en python para mejor compresion de los compiladores dentro de Raspbian.
 
@@ -31,7 +31,7 @@ asi se declrararon las conexiones y a cuales pines iban:
 ## ESTA IMAGEN ES SOLO UNA REPRESENTACION NO ES LA CONEXION REAL
 ![image](https://github.com/acr0604/Arquitectura-de-Computadoras/assets/122131509/a9a76a1a-5d7c-4a2a-959f-2526d6e1edb5)
 
-##Resultados:
+## Resultados:
 
 
 
