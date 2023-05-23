@@ -23,3 +23,4 @@ Como se menciono anteriormente aqui mostraremos las 2 lineas de codigo necesaria
 
 ## Resultados:
 
+![video](https://drive.google.com/file/d/1h_SA9QXWL_WqMu2l-H4SusKOMsSAcZa8/view?usp=sharing)
