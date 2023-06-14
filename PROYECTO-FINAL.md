@@ -31,6 +31,9 @@ KY-026 esta conectado al GPIO 6 y por ultimo el LM-393 esta conectado al GPIO 26
                            La siguiente imagen muestra los resultados obtenidos en la matriz de LEDs
 ![image](https://github.com/acr0604/Arquitectura-de-Computadoras/assets/122131509/0f88e38b-8468-4a4b-ae9b-78ddeb2dae55)
 
+                           La siguiente imagen muestra el Diagrama de Conexion de la Matriz de LEDs
+![image](https://github.com/acr0604/Arquitectura-de-Computadoras/assets/122131509/9c8f09ab-d604-4de4-84b8-8ea14e63d0a3)
+
 
                            La siguiente imagen muestra los resultados en el OLED
 ![WhatsApp Image 2023-06-14 at 12 11 49 PM](https://github.com/acr0604/Arquitectura-de-Computadoras/assets/122131509/13dd65e3-7901-43a6-9ceb-c5e120b8ee1f)
