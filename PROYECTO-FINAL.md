@@ -33,7 +33,7 @@ KY-026 esta conectado al GPIO 6 y por ultimo el LM-393 esta conectado al GPIO 26
 ![WhatsApp Image 2023-06-14 at 12 11 49 PM](https://github.com/acr0604/Arquitectura-de-Computadoras/assets/122131509/13dd65e3-7901-43a6-9ceb-c5e120b8ee1f)
 
 
-## PRESENTACION:
+## Presentacion:
 https://www.canva.com/design/DAFknoB8MXM/uOaBni71dyR6uJb1wouUOg/edit?utm_content=DAFknoB8MXM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 ## Conclusion:
