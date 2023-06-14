@@ -33,8 +33,10 @@ KY-026 esta conectado al GPIO 6 y por ultimo el LM-393 esta conectado al GPIO 26
 ![WhatsApp Image 2023-06-14 at 12 11 49 PM](https://github.com/acr0604/Arquitectura-de-Computadoras/assets/122131509/13dd65e3-7901-43a6-9ceb-c5e120b8ee1f)
 
 
-## Presentacion:
-https://www.canva.com/design/DAFknoB8MXM/uOaBni71dyR6uJb1wouUOg/edit?utm_content=DAFknoB8MXM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+## Presentacion y Video:
+   presentacion: https://www.canva.com/design/DAFknoB8MXM/uOaBni71dyR6uJb1wouUOg/edit?utm_content=DAFknoB8MXM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
+   Video: https://drive.google.com/file/d/1ARdzIhEHwrmdbWUj91E3XZjRq0VLcFqI/view?usp=sharing
 
 ## Conclusion:
    Para concluir, este proyecto fue muy retador a la hora de fabricarlo, programarlo y conectarlo, se empezaron con diferentes iteraciones hatsa que se fue perfeccionando, lo mas complicado de este proyecto fue la Matriz de led para que pudiera recibir los valores y que no estuviera mostrando mal los datos, otra de las cosas complicadas fueron las conexiones ya que algunos de los cables que es tenian estaban desgastados hasta el punto que no mandaban bien los datos por una falla interna del cable por lo que se tuvieron que remplazar por nuevos.
