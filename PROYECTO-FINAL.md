@@ -1,5 +1,8 @@
+//Alberto Chavez Rojas
+//A01231730
+
 ## Introduccion:
-   El fiin de este proyecto es principalmente para utiizar el conocimiento aprendido de UART, I2C, GPIO, etc.
+   El fin de este proyecto es principalmente para utiizar el conocimiento aprendido de UART, I2C, GPIO, etc.
 Por consiguiente se mediran 5 variables diferentes con multiples sensores estas variables seran mandadas a una nube de datos en tiempo real, seran mostrados en un display OLEd y una matriz de LEDs.
 
 ## Metodologia:
