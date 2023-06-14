@@ -11,6 +11,7 @@ Por consiguiente se mediran 5 variables diferentes con multiples sensores estas 
    2. DHT11   - Mide Temperatura y Humedad 
    3. KY-026  - Detecta Flama o fuego
    4. LM-393  - Detecta Luz
+
    cada sensor se conecto a un respectivo GPIO, el OLED va conectado a los pines que estan asignados como SCL y SDA, el Ultrasonico esta conectado al GPIO trig = 11 y echo = 8, el DHT11 esta conectado al GPIO 4
 KY-026 esta conectado al GPIO 6 y por ultimo el LM-393 esta conectado al GPIO 26, cabe aclarar que los pines a los que van conectados tienen otro numero no son los de los GPIO. Por ultimo se conecto un arduino a la Raspberry Pi con el fin de utilizarlo como la seccion del serial, esta parte del circuito es para mostrar en la Matriz de LEDs las mediciones del sensor activo, unicamente 1 sensor debe estar activo a la vez, para esto se utilizaron radio botones.
    A continuacion se muestran las conexiones de la raspberry:
